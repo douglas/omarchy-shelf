@@ -3,6 +3,8 @@
 Live thumbnails of the windows you minimized in Omarchy (SUPER+M), on the
 focused monitor. Click one to bring it back to the workspace you're on.
 
+![Shelf showing three minimized windows](preview.png)
+
 Omarchy's dock is the only built-in way back to a minimized window, and it
 shows no previews. Shelf is a small shell plugin, written in QML, that talks to
 Hyprland only through its public IPC. It is built like Omarchy's own Emojis
