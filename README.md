@@ -25,6 +25,18 @@ o.bind("SUPER + SHIFT + M", "Minimized windows (Shelf)", { panel = "io.github.do
 
 SUPER+SHIFT+M opens Music in Omarchy by default; the `unbind` replaces it.
 
+Shelf needs nothing beyond Omarchy itself: no extra packages, no network
+access, and it runs no commands. It works with Omarchy's own minimize
+(SUPER+M) and never changes your configuration.
+
+## Remove
+
+```bash
+omarchy plugin remove io.github.douglas.shelf
+```
+
+Then delete the two SUPER+SHIFT+M lines from `~/.config/hypr/bindings.lua`.
+
 ## Use
 
 - **Mouse:** click a thumbnail to bring that window back. Click outside the
