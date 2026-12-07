@@ -54,8 +54,6 @@ function moveSelection(index, direction, count, cols) {
   else if (direction === "right") next = index + 1
   else if (direction === "up") next = index - cols
   else if (direction === "down") next = index + cols
-  else if (direction === "next") next = (index + 1) % count
-  else if (direction === "prev") next = (index - 1 + count) % count
   if (next < 0 || next >= count) return index
   return next
 }

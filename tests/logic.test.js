@@ -51,14 +51,12 @@ test("fitBox keeps the window's shape", () => {
   expect(L.fitBox(900, 1600, 320, 200)).toEqual({ w: 113, h: 200 })
 })
 
-test("moveSelection stays inside the grid and wraps for next/prev", () => {
+test("moveSelection moves within the grid and stays put at the edges", () => {
   expect(L.moveSelection(0, "left", 5, 3)).toBe(0)
   expect(L.moveSelection(0, "right", 5, 3)).toBe(1)
   expect(L.moveSelection(1, "down", 5, 3)).toBe(4)
   expect(L.moveSelection(2, "down", 5, 3)).toBe(2)
-  expect(L.moveSelection(4, "next", 5, 3)).toBe(0)
-  expect(L.moveSelection(0, "prev", 5, 3)).toBe(4)
-  expect(L.moveSelection(0, "next", 0, 3)).toBe(-1)
+  expect(L.moveSelection(0, "left", 0, 3)).toBe(-1)
 })
 
 test("restoreDispatches moves, focuses and raises, and refuses bad input", () => {
