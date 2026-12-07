@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "io.github.douglas.shelf",
+  "name": "Shelf",
+  "version": "0.1.0",
+  "author": "Douglas Soares de Andrade",
+  "description": "Live thumbnails of your minimized windows; click one to bring it back",
+  "kinds": ["overlay"],
+  "keepLoaded": true,
+  "entryPoints": {
+    "overlay": "Shelf.qml"
+  },
+  "license": "MIT"
+}
